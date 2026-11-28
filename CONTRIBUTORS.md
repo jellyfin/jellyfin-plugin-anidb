@@ -6,6 +6,7 @@
  - [dkanada](https://github.com/dkanada)
  - [StillLoading](https://github.com/StillLoading)
  - [Nalsai](https://github.com/Nalsai)
+ - [diginatrium](https://github.com/diginatrium)
 
 # Emby Contributors
 
@@ -14,4 +15,3 @@
  - [DaniGTA](https://github.com/DaniGTA)
  - [mtlott](https://github.com/mtlott)
  - [mcd1992](https://github.com/mcd1992)
- - [diginatrium](https://github.com/diginatrium)
