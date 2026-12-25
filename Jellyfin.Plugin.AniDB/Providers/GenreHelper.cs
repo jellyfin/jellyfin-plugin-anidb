@@ -138,9 +138,10 @@ public static class GenreHelper
 
         if (config.AnimeDefaultGenre != AnimeDefaultGenreType.None)
         {
-            series.Genres = [.. series.Genres
+            series.Genres = series.Genres
                 .Except(second, StringComparer.OrdinalIgnoreCase)
-                .Prepend(config.AnimeDefaultGenre.ToString())];
+                .Prepend(config.AnimeDefaultGenre.ToString())
+                .ToArray();
         }
 
         if (config.MaxGenres > 0)
