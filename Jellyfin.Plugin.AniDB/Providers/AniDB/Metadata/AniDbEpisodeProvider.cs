@@ -577,7 +577,7 @@ public partial class AniDbEpisodeProvider(IServerConfigurationManager configurat
         }
 
         // AniDB titles both under the one numbering, so the word is the whole of the difference.
-        var wanted = named.Groups["kind"].Value.StartsWith('o') || named.Groups["kind"].Value.StartsWith('O')
+        var wanted = named.Groups["kind"].Value.StartsWith('o', StringComparison.Ordinal) || named.Groups["kind"].Value.StartsWith('O', StringComparison.Ordinal)
             ? "opening"
             : "ending";
 

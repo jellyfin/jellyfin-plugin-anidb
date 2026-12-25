@@ -160,9 +160,10 @@ internal static class AniDbSimilarityRanker
     }
 
     private static IReadOnlyList<AniDbRankedAnime> Order(Dictionary<string, double> scores)
-        => [.. scores
+        => scores
             .OrderByDescending(entry => entry.Value)
             .ThenBy(entry => entry.Key, StringComparer.Ordinal)
             .Take(MaxRankedEntries)
-            .Select(entry => new AniDbRankedAnime(entry.Key, entry.Value))];
+            .Select(entry => new AniDbRankedAnime(entry.Key, entry.Value))
+            .ToArray();
 }

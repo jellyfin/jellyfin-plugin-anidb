@@ -446,10 +446,11 @@ public sealed class AniDbSimilarItemsProvider : ILocalSimilarItemsProvider<Serie
             return best.Keys;
         }
 
-        return [.. best
+        return best
             .OrderByDescending(entry => entry.Value)
             .Take(MaxCandidatesPerQuery)
-            .Select(entry => entry.Key)];
+            .Select(entry => entry.Key)
+            .ToArray();
     }
 
     /// <summary>
